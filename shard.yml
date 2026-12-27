@@ -1,0 +1,10 @@
+name: ara4760
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Comedy Planner — Local theatre comedy planner with goals, tasks, deadlines and on-device reminders (ARA 4760, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4760:
+    main: src/main.cr
